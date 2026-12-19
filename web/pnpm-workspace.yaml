@@ -30,5 +30,5 @@ allowBuilds:
 # 0.23.6 ask for ^11.0.5 themselves: once they are taken, only
 # typescript-estree needs this.
 overrides:
-  js-yaml@4.3.1: 4.3.2
+  js-yaml@4.3.1: 4.3.3
   minimatch@^10: ^11.0.8
