@@ -13,7 +13,7 @@
 
 # The web UI: a static build, served by the server from the same origin as
 # the API. Node exists only in this stage; the runtime image has none.
-FROM node:26-trixie-slim@sha256:5adad64f9a1fca2d51972caa65983634c8a774eb300d72b20f7f2a0f60368072 AS web
+FROM node:26-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS web
 WORKDIR /web
 RUN npm install --global pnpm@11.28.11
 # Dependencies first, from the lockfile alone, so they are cached across
