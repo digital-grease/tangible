@@ -44,7 +44,7 @@ workspace = true
 # A fake identity provider's signing key and ID tokens, for the OIDC route
 # tests: the aws-lc that verification uses.
 aws-lc-rs = "1.18.0"
-jsonwebtoken = { version = "11.1.0", default-features = false, features = ["aws_lc_rs"] }
+jsonwebtoken = { version = "12.0.0", default-features = false, features = ["aws_lc_rs"] }
 async-trait = "0.1.91"
 # Makes the buckets and objects the S3 import tests read, signed the same
 # way the integrations crate signs.
