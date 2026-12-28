@@ -14,7 +14,7 @@ crc32fast = "1.5.4"
 hex = "0.4.3"
 # Reads Logiqx XML DATs (docs/plans/dat-matching.md H2). No features: no
 # serde, no encodings but UTF-8, and it expands no entity but XML's own.
-quick-xml = "0.42.0"
+quick-xml = "0.43.0"
 serde = { version = "1.0.229", features = ["derive"] }
 # Archive imports (docs/plans/archives.md): ZIP, 7z and tar, the owner's
 # choice of 2026-11-02, read in pure Rust with no C library. Only what
