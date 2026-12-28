@@ -17,7 +17,7 @@ getrandom = "0.4.3"
 # Verifies OpenID Connect ID tokens (ADR 0018, docs/plans/oidc.md): their
 # signatures, on aws-lc, which rustls already brings, and registered claims.
 # Not the rust_crypto backend, which brings `rsa` and RUSTSEC-2023-0071.
-jsonwebtoken = { version = "11.1.0", default-features = false, features = ["aws_lc_rs"] }
+jsonwebtoken = { version = "12.0.0", default-features = false, features = ["aws_lc_rs"] }
 # The outbound client (ADR 0016): the same reqwest the worker already uses,
 # with rustls, and its own resolver.
 reqwest = { version = "0.13.4", default-features = false, features = ["rustls"] }
